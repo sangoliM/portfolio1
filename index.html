@@ -1,0 +1,729 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1">
+
+    <title>AM Geeks — Creative Digital Studio</title>
+
+    <link rel="stylesheet" href="style.css">
+
+    <script defer src="script.js"></script>
+
+</head>
+
+<body>
+
+    <!-- ========================================
+         LOADING ANIMATION
+    ========================================= -->
+
+<div class="loader">
+    <div class="opening-brand">
+        <span>AM</span>
+        <span>GEEKS</span><b>.</b>
+    </div>
+</div>
+
+<div class="progress"></div>
+
+    <!-- ========================================
+         STICKY NAVIGATION BAR
+    ========================================= -->
+
+    <header>
+
+        <a class="logo" href="#home">
+            AM GEEKS<b>.</b>
+        </a>
+
+        <nav id="nav">
+
+            <a href="#work">Work</a>
+
+            <a href="#services">Services</a>
+
+            <a href="#studio">Studio</a>
+
+        </nav>
+
+        <div class="nav-contact">
+
+            <!-- WhatsApp Icon -->
+
+            <a
+                class="whatsapp-link"
+                href="https://wa.me/918074876284?text=Hello%20AM%20Geeks%2C%20I%20would%20like%20to%20discuss%20a%20website%20project."
+                target="_blank"
+                rel="noopener noreferrer"
+                aria-label="WhatsApp AM Geeks"
+            >
+
+                <svg
+                    width="26"
+                    height="26"
+                    viewBox="0 0 32 32"
+                    aria-hidden="true"
+                >
+
+                    <path
+                        d="M16 3a13 13 0 0 0-11 20L3 29l6-2A13 13 0 1 0 16 3Z"
+                        fill="none"
+                        stroke="currentColor"
+                        stroke-width="2"
+                    ></path>
+
+                    <path
+                        d="M11 8c-1 0-3 2-3 4 0 5 7 12 12 12 2 0 4-2 4-4l-5-3-2 2c-3-1-5-3-6-6l2-2-2-3Z"
+                        fill="currentColor"
+                    ></path>
+
+                </svg>
+
+            </a>
+
+
+            <!-- Email Button -->
+
+            <a
+                class="cta"
+                href="mailto:amgeeksonline@gmail.com"
+            >
+                Email us ↗
+            </a>
+
+        </div>
+
+
+        <!-- Mobile Navigation -->
+
+        <button
+            class="menu"
+            aria-label="Toggle navigation"
+            aria-expanded="false"
+        >
+            ☰
+        </button>
+
+    </header>
+
+
+    <!-- ========================================
+         MAIN WEBSITE CONTENT
+    ========================================= -->
+
+    <main>
+
+
+        <!-- ====================================
+             HERO SECTION
+        ===================================== -->
+
+        <section class="hero" id="home">
+
+            <canvas id="art" aria-hidden="true"></canvas>
+
+            <div class="kicker">
+                Independent creative technology studio
+            </div>
+
+            <h1>
+                Beyond<br>
+                <span>ordinary.</span>
+            </h1>
+
+            <div class="bottom">
+
+                <p>
+                    Digital experiences crafted with
+                    imagination, precision and purpose.
+                </p>
+
+                <a class="cta" href="#work">
+                    Explore our work ↓
+                </a>
+
+            </div>
+
+        </section>
+
+
+        <!-- ====================================
+             STUDIO PHILOSOPHY
+        ===================================== -->
+
+        <section class="philosophy" id="studio">
+
+            <p class="kicker">
+                The AM Geeks philosophy
+            </p>
+
+            <div class="reveal">
+                Design.
+                <small>IMAGINATION</small>
+            </div>
+
+            <div class="reveal">
+                Develop.
+                <small>PRECISION</small>
+            </div>
+
+            <div class="reveal outline">
+                Deliver.
+                <small>PURPOSE</small>
+            </div>
+
+            <p class="reveal">
+                An independent digital studio creating
+                distinctive websites for businesses,
+                entrepreneurs and individuals.
+            </p>
+
+        </section>
+
+
+        <!-- ====================================
+             PROJECT SHOWCASE
+        ===================================== -->
+
+        <section id="work">
+
+            <div class="kicker">
+                The things we create
+            </div>
+
+            <h2 class="heading reveal">
+                Selected<br>
+                work.
+            </h2>
+
+            <!--
+                Five project concepts are
+                generated dynamically by script.js.
+            -->
+
+            <div class="work" id="projects"></div>
+
+            <p class="muted">
+                Illustrative website concepts,
+                not verified client projects.
+            </p>
+
+        </section>
+
+
+        <!-- ====================================
+             SERVICES AND PRICING
+        ===================================== -->
+
+        <section class="light" id="services">
+
+            <div class="kicker">
+                Our services
+            </div>
+
+            <h2 class="heading reveal">
+                Designed to work.<br>
+                Built to last.
+            </h2>
+
+
+            <!-- ================================
+                 STATIC WEBSITE
+            ================================= -->
+
+            <div class="service-row reveal">
+
+                <div class="service-info">
+
+                    <h3>Static website</h3>
+
+                    <div class="service-price">
+                        ₹11,999
+                    </div>
+
+                    <p>
+                        A professional digital presence
+                        for your business.
+                    </p>
+
+                    <a
+                        class="cta"
+                        href="https://wa.me/918074876284?text=Hello%20AM%20Geeks%2C%20I%20would%20like%20to%20discuss%20a%20static%20website."
+                        target="_blank"
+                        rel="noopener noreferrer"
+                    >
+                        Get started ↗
+                    </a>
+
+                </div>
+
+
+                <!-- Static Website Feature Card -->
+
+                <div class="feature-card">
+
+                    <h4>What's included</h4>
+
+                    <ul>
+
+                        <li>Responsive website design</li>
+
+                        <li>Product and service showcase</li>
+
+                        <li>Business contact integration</li>
+
+                        <li>Mobile-friendly layout</li>
+
+                        <li>Deployment assistance</li>
+
+                    </ul>
+
+                </div>
+
+            </div>
+
+
+            <!-- ================================
+                 WEBSITE WITH ADMIN PANEL
+            ================================= -->
+
+            <div class="service-row reveal">
+
+                <div class="service-info">
+
+                    <h3>Website + Admin</h3>
+
+                    <div class="service-price">
+                        ₹15,999
+                    </div>
+
+                    <p>
+                        Take control of your website
+                        and manage your products
+                        independently.
+                    </p>
+
+                    <a
+                        class="cta"
+                        href="https://wa.me/918074876284?text=Hello%20AM%20Geeks%2C%20I%20would%20like%20to%20discuss%20a%20website%20with%20an%20admin%20panel."
+                        target="_blank"
+                        rel="noopener noreferrer"
+                    >
+                        Get started ↗
+                    </a>
+
+                </div>
+
+
+                <!-- Admin Website Feature Card -->
+
+                <div class="feature-card">
+
+                    <h4>What's included</h4>
+
+                    <ul>
+
+                        <li>Responsive business website</li>
+
+                        <li>Admin dashboard</li>
+
+                        <li>Update product images</li>
+
+                        <li>Update product prices</li>
+
+                        <li>Admin panel guidance</li>
+
+                        <li>Deployment assistance</li>
+
+                    </ul>
+
+                </div>
+
+            </div>
+
+
+            <!-- ================================
+                 PREMIUM PORTFOLIO
+            ================================= -->
+
+            <div class="service-row reveal">
+
+                <div class="service-info">
+
+                    <h3>Premium portfolio</h3>
+
+                    <div class="service-price">
+                        ₹15,000–₹20,000
+                    </div>
+
+                    <p>
+                        Stand out with a distinctive
+                        website that represents your
+                        personal brand.
+                    </p>
+
+                    <a
+                        class="cta"
+                        href="https://wa.me/918074876284?text=Hello%20AM%20Geeks%2C%20I%20would%20like%20to%20discuss%20a%20premium%20portfolio%20website."
+                        target="_blank"
+                        rel="noopener noreferrer"
+                    >
+                        Get started ↗
+                    </a>
+
+                </div>
+
+
+                <!-- Portfolio Feature Card -->
+
+                <div class="feature-card">
+
+                    <h4>What's included</h4>
+
+                    <ul>
+
+                        <li>Personalized portfolio design</li>
+
+                        <li>Premium interactive animations</li>
+
+                        <li>Skills and project showcase</li>
+
+                        <li>Resume download integration</li>
+
+                        <li>Professional contact integration</li>
+
+                        <li>Responsive layout</li>
+
+                        <li>Deployment assistance</li>
+
+                    </ul>
+
+                </div>
+
+            </div>
+
+
+            <!-- ================================
+                 COMMON POST-LAUNCH SUPPORT
+            ================================= -->
+
+            <div class="support-card reveal">
+
+                <div class="support-label">
+
+                    <span class="support-dot"></span>
+
+                    INCLUDED WITH EVERY PACKAGE
+
+                </div>
+
+                <h3>
+                    We support you beyond the launch.
+                </h3>
+
+                <div class="support-grid">
+
+
+                    <!-- Free Issue Resolution -->
+
+                    <div class="support-item">
+
+                        <h4>30 days</h4>
+
+                        <p>
+                            Free issue resolution
+                        </p>
+
+                    </div>
+
+
+                    <!-- Free Minor Customization -->
+
+                    <div class="support-item">
+
+                        <h4>15 days</h4>
+
+                        <p>
+                            Free minor customization
+                            within scope
+                        </p>
+
+                    </div>
+
+
+                    <!-- Paid Maintenance -->
+
+                    <div class="support-item">
+
+                        <h4>₹500–₹2,000</h4>
+
+                        <p>
+                            Paid changes after 30 days,
+                            depending on complexity
+                        </p>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+
+            <!-- Additional Charges -->
+
+            <p class="service-note">
+
+                Custom UI, images, videos, domain,
+                hosting and advanced functionality
+                are quoted separately.
+
+            </p>
+
+        </section>
+
+
+        <!-- ====================================
+             DEVELOPMENT PROCESS
+        ===================================== -->
+
+        <section>
+
+            <div class="kicker">
+                Our process
+            </div>
+
+            <h2 class="heading reveal">
+                Great things take shape.
+            </h2>
+
+
+            <!-- Discover -->
+
+            <div class="line reveal">
+
+                <h3>Discover ↘</h3>
+
+                <p>
+                    Understand your business and goals.
+                </p>
+
+            </div>
+
+
+            <!-- Design -->
+
+            <div class="line reveal">
+
+                <h3>Design ↘</h3>
+
+                <p>
+                    Create a distinctive visual direction.
+                </p>
+
+            </div>
+
+
+            <!-- Develop -->
+
+            <div class="line reveal">
+
+                <h3>Develop ↘</h3>
+
+                <p>
+                    Build your responsive digital experience.
+                </p>
+
+            </div>
+
+
+            <!-- Refine -->
+
+            <div class="line reveal">
+
+                <h3>Refine ↘</h3>
+
+                <p>
+                    Test and incorporate feedback.
+                </p>
+
+            </div>
+
+
+            <!-- Launch -->
+
+            <div class="line reveal">
+
+                <h3>Launch ↘</h3>
+
+                <p>
+                    Deploy and support your website.
+                </p>
+
+            </div>
+
+
+            <!-- Technologies -->
+
+            <p class="muted">
+
+                HTML5 · CSS3 · JavaScript ·
+                Git &amp; GitHub · Responsive design ·
+                API integration · AI tools
+
+            </p>
+
+        </section>
+
+
+        <!-- ====================================
+             FREQUENTLY ASKED QUESTIONS
+        ===================================== -->
+
+        <section>
+
+            <h2 class="heading reveal">
+                Good to know.
+            </h2>
+
+
+            <!-- FAQ: Product Management -->
+
+            <details>
+
+                <summary>
+                    Can I update my products?
+                </summary>
+
+                <p>
+                    Yes, with the admin package
+                    and provided guidance.
+                </p>
+
+            </details>
+
+
+            <!-- FAQ: Portfolio Websites -->
+
+            <details>
+
+                <summary>
+                    Do you create portfolios?
+                </summary>
+
+                <p>
+                    Yes, premium portfolios cost
+                    ₹15,000–₹20,000 depending on scope.
+                </p>
+
+            </details>
+
+
+            <!-- FAQ: Domain and Hosting -->
+
+            <details>
+
+                <summary>
+                    Are hosting and domain included?
+                </summary>
+
+                <p>
+                    They are quoted separately.
+                </p>
+
+            </details>
+
+
+            <!-- FAQ: Custom Visuals -->
+
+            <details>
+
+                <summary>
+                    Can I request custom visuals?
+                </summary>
+
+                <p>
+                    Yes, custom UI, AI imagery and
+                    videos are individually quoted.
+                </p>
+
+            </details>
+
+
+            <!-- FAQ: Post-launch Support -->
+
+            <details>
+
+                <summary>
+                    What support is included?
+                </summary>
+
+                <p>
+                    Every website package includes
+                    30 days of free issue resolution
+                    and 15 days of free minor
+                    customization within scope.
+                </p>
+
+            </details>
+
+        </section>
+
+    </main>
+
+
+    <!-- ========================================
+         COMPACT WEBSITE FOOTER
+         WITHOUT CONTACT INFORMATION
+    ========================================= -->
+
+    <footer class="site-footer" id="contact">
+
+    <div class="footer-brand">
+
+        <a class="logo" href="#home">
+            AM GEEKS<b>.</b>
+        </a>
+
+        <p>Design. Develop. Deliver.</p>
+
+    </div>
+
+    <div class="footer-bottom">
+
+        <small>© 2026 AM Geeks</small>
+
+        <a class="back-top"
+           href="#home"
+           aria-label="Back to top">
+            ↑
+        </a>
+
+    </div>
+
+</footer>
+
+
+
+    <!-- ========================================
+         PROJECT CONCEPT PREVIEW DIALOG
+    ========================================= -->
+
+    <dialog id="dialog">
+
+        <button class="cta" id="close">
+            Close ×
+        </button>
+
+        <div id="dialogbody"></div>
+
+    </dialog>
+
+</body>
+
+</html>
